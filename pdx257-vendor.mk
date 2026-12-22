@@ -28,7 +28,4 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pdx257/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf
 
 PRODUCT_PACKAGES += \
-    libar-pal
-
-PRODUCT_PACKAGES += \
     vendor_firmware_qca6755_bdwlan_elf
